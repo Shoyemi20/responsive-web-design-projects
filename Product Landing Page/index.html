@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <img id="header-img" src="https://example.com/logo.png" alt="Company Logo">
+        <nav id="nav-bar">
+            <a class="nav-link" href="#features">Features</a>
+            <a class="nav-link" href="#video">Video</a>
+            <a class="nav-link" href="#pricing">Pricing</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="features">
+            <h2>Premium Features</h2>
+            <p>Our product offers the best features in the market.</p>
+        </section>
+
+        <iframe id="video" width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+
+        <section id="pricing">
+            <h2>Pricing Plans</h2>
+            <div class="pricing-container">
+                <div class="price-card">
+                    <h3>Basic</h3>
+                    <p>$9.99/month</p>
+                </div>
+                <div class="price-card">
+                    <h3>Pro</h3>
+                    <p>$19.99/month</p>
+                </div>
+                <div class="price-card">
+                    <h3>Enterprise</h3>
+                    <p>$49.99/month</p>
+                </div>
+            </div>
+        </section>
+
+        <form id="form" action="https://www.freecodecamp.com/email-submit" method="post">
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            <input type="submit" id="submit" value="Subscribe">
+        </form>
+    </main>
+</body>
+</html>
